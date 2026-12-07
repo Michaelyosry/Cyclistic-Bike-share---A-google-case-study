@@ -1,1 +1,1 @@
-# Cyclistic-Bike-share---A-google-case-study
+# Dataset\n\nThe original notebook uses 12 monthly CSV files covering April 2020 through March 2021. The dataset is not redistributed in this repository. Obtain it from the authorized source and attach it to the Kaggle notebook under the expected `cyclistic` input directory, or configure the file paths for your local environment.\n
